@@ -4,9 +4,11 @@ import en from './content/en.mjs';
 
 export const SITE = { name: 'AutoCar Dour' };
 
-/* Temporary stock photography (Unsplash CDN). Replace with real photos when available. */
+/* Temporary photography: Unsplash stock, or AI-generated images on Cloudinary
+   ({ cld: public path, tx: transformation applied before resizing }). Replace with real photos when available. */
 export const PHOTOS = {
-  coach: 'photo-1544620347-c4fd4a3d5957',
+  // AI-generated (Cloudinary): coach in the Hainaut countryside; crop removes a generated signature at the bottom.
+  coach: { cld: 'autocardour/autocar-campagne-hainaut.jpg', tx: 'c_crop,h_0.9,g_north/' },
   coachSide: 'photo-1557223562-6c77ef16210f',
   hero: 'photo-1610099610040-ab19f3a5ec35',
   chauffeur: 'photo-1558222209-134191edfe0d',
@@ -14,8 +16,12 @@ export const PHOTOS = {
   airport: 'photo-1553619948-505cc1cdc320',
   event: 'photo-1540575467063-178a50c2df87',
 };
-export const photoUrl = (key, w) =>
-  `https://images.unsplash.com/${PHOTOS[key]}?auto=format&q=70&w=${w}&fit=crop`;
+export function photoUrl(key, w) {
+  const p = PHOTOS[key];
+  return p.cld
+    ? `https://res.cloudinary.com/du4wqqv37/image/upload/${p.tx || ''}f_auto,q_auto,w_${w}/${p.cld}`
+    : `https://images.unsplash.com/${p}?auto=format&q=70&w=${w}&fit=crop`;
+}
 
 export const LOCALES = [fr, en];
 export const other = (L) => LOCALES.find((o) => o !== L);

@@ -66,7 +66,7 @@ export default {
       h1: 'Coach hire with driver in Dour, Belgium',
       lead: 'A tour group arriving in Belgium, a school visiting the Western Front, a team heading to a tournament or wedding guests who need getting home: AutoCar Dour moves your group, driver included, quoted individually.',
       img: 'coach',
-      imgAlt: 'Touring coach at dusk',
+      imgAlt: 'Coach on a country road in Hainaut, with a village and a wooded slag heap on the horizon',
       sections: [
         {
           h2: 'Group transport from the edge of Wallonia',
@@ -180,7 +180,7 @@ export default {
       h1: 'Group tours and day trips by coach',
       lead: 'A tour group based near Mons for a few days, a sports club over for a tournament, a society on its annual outing: everyone travels together, and nobody has to drive on the right-hand side of the road.',
       img: 'coach',
-      imgAlt: 'Touring coach at dusk',
+      imgAlt: 'Coach on a country road in Hainaut, with a village and a wooded slag heap on the horizon',
       sections: [
         {
           h2: 'Who books a coach with us?',
@@ -845,7 +845,7 @@ export default {
         {
           h2: 'Hosting and third-party services',
           html: `<p>The website is hosted by Netlify, which also processes form submissions. Like any host, Netlify records technical connection data, including IP addresses.</p>
-<p>Some photographs are loaded from Unsplash’s servers, in which case your browser sends them your IP address. The site sets no analytics or advertising cookies.</p>`,
+<p>Some images are loaded from Unsplash’s and Cloudinary’s servers, in which case your browser sends them your IP address. The site sets no analytics or advertising cookies.</p>`,
         },
         {
           h2: 'Your rights',

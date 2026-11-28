@@ -66,7 +66,7 @@ export default {
       h1: 'Location d’autocar avec chauffeur à Dour',
       lead: 'Excursion d’un club, voyage scolaire, sortie d’entreprise, invités d’un mariage ou groupe à conduire à l’aéroport : AutoCar Dour transporte votre groupe au départ de Dour et du Hainaut, chauffeur compris, sur devis.',
       img: 'coach',
-      imgAlt: 'Autocar de tourisme à la tombée du jour',
+      imgAlt: 'Autocar sur une route de campagne du Hainaut, avec un village et un terril boisé à l’horizon',
       sections: [
         {
           h2: 'Votre autocar avec chauffeur, au départ de Dour',
@@ -180,7 +180,7 @@ export default {
       h1: 'Excursions de groupe en autocar au départ de Dour',
       lead: 'Un club de foot qui se déplace pour un tournoi, une amicale de pensionnés en sortie à la mer, un comité qui emmène ses membres au marché de Noël : tout le monde voyage ensemble, et personne ne prend le volant.',
       img: 'coach',
-      imgAlt: 'Autocar de tourisme à la tombée du jour',
+      imgAlt: 'Autocar sur une route de campagne du Hainaut, avec un village et un terril boisé à l’horizon',
       sections: [
         {
           h2: 'Qui organise des sorties en autocar ?',
@@ -844,7 +844,7 @@ export default {
         {
           h2: 'Hébergement et services tiers',
           html: `<p>Le site est hébergé par Netlify, qui traite également l’envoi du formulaire. Comme tout hébergeur, Netlify enregistre des données techniques de connexion, dont l’adresse IP.</p>
-<p>Certaines photographies sont chargées depuis les serveurs d’Unsplash ; votre navigateur leur transmet alors votre adresse IP. Le site ne dépose aucun cookie de mesure d’audience ou de publicité.</p>`,
+<p>Certaines images sont chargées depuis les serveurs d’Unsplash et de Cloudinary ; votre navigateur leur transmet alors votre adresse IP. Le site ne dépose aucun cookie de mesure d’audience ou de publicité.</p>`,
         },
         {
           h2: 'Vos droits',
