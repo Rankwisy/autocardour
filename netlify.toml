@@ -1,0 +1,60 @@
+# One Netlify site, two custom domains, two languages.
+# The build writes dist/fr (French) and dist/en (English); each domain is
+# rewritten (status 200, URL unchanged) onto its own folder. Both domains must
+# be assigned to this site (primary domain + domain alias) for the rules to fire.
+
+[build]
+  command = "node tools/build.mjs && node tools/check.mjs"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# ---- www -> apex ----
+[[redirects]]
+  from = "https://www.autocardour.be/*"
+  to = "https://autocardour.be/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.autocardour.com/*"
+  to = "https://autocardour.com/:splat"
+  status = 301
+  force = true
+
+# ---- Domain -> language folder ----
+[[redirects]]
+  from = "https://autocardour.com/*"
+  to = "/en/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "https://autocardour.be/*"
+  to = "/fr/:splat"
+  status = 200
+  force = true
+
+# ---- Any other host (xxx.netlify.app, deploy previews): French by default.
+# Not forced, so /fr/... and /en/... stay reachable there for previewing.
+[[redirects]]
+  from = "/*"
+  to = "/fr/:splat"
+  status = 200
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains"
+    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https://images.unsplash.com data:; font-src 'self'; connect-src 'self'; form-action 'self'; frame-ancestors 'self'; base-uri 'self'; object-src 'none'"
+
+# Assets carry a content hash in their query string (?v=...), so they can be cached for a year.
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

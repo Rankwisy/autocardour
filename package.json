@@ -1,0 +1,15 @@
+{
+  "name": "autocardour",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AutoCar Dour — bilingual static site (autocardour.be in French, autocardour.com in English)",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "check": "node tools/build.mjs && node tools/check.mjs",
+    "dev": "node tools/build.mjs && node tools/serve.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
