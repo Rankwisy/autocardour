@@ -22,15 +22,15 @@ export default {
     more: 'En savoir plus',
     faq: 'Questions fréquentes',
     related: 'À lire aussi',
-    footerAbout: 'Chauffeur privé et transport de personnes au départ de Dour, Blaugies, Wihéries et Élouges, dans le Hainaut.',
+    footerAbout: 'Location d’autocar avec chauffeur et transport de groupes au départ de Dour, Blaugies, Wihéries et Élouges, dans le Hainaut.',
   },
 
-  nav: ['chauffeur', 'airport', 'events', 'business', 'hainaut', 'contact'],
+  nav: ['coach', 'groups', 'schools', 'airport', 'contact'],
 
   footer: [
-    ['Services', ['chauffeur', 'airport', 'stations', 'events', 'festival', 'business']],
-    ['Trajets', ['mons', 'brussels', 'valenciennes', 'hainaut']],
-    ['Dour', ['guide', 'contact', 'privacy']],
+    ['Autocar', ['coach', 'groups', 'schools', 'business', 'events', 'festival']],
+    ['Transferts', ['airport', 'stations', 'mons', 'brussels', 'valenciennes', 'chauffeur']],
+    ['Dour', ['hainaut', 'guide', 'contact', 'privacy']],
   ],
 
   form: {
@@ -60,45 +60,220 @@ export default {
     home: {
       slug: '',
       nav: 'Accueil',
-      title: 'AutoCar Dour – Chauffeur privé et transport à Dour (7370)',
-      desc: 'Chauffeur privé, transferts aéroport et transport de personnes au départ de Dour, Blaugies, Wihéries et Élouges. Demandez votre devis par e-mail.',
+      title: 'Location autocar avec chauffeur à Dour (7370) – AutoCar Dour',
+      desc: 'Location d’autocar avec chauffeur à Dour et dans le Hainaut : excursions de groupe, voyages scolaires, transferts aéroport, mariages, entreprises. Devis par e-mail.',
       eyebrow: 'Dour · 7370 · Hainaut',
-      h1: 'Chauffeur privé et transport de personnes à Dour',
-      lead: 'Un trajet vers l’aéroport, une gare, un rendez-vous à Mons ou une soirée dans la région : AutoCar Dour organise votre déplacement au départ de Dour et des Hauts-Pays, sur simple demande de devis.',
-      img: 'hero',
-      imgAlt: 'Voiture avec chauffeur sur une route de nuit',
+      h1: 'Location d’autocar avec chauffeur à Dour',
+      lead: 'Excursion d’un club, voyage scolaire, sortie d’entreprise, invités d’un mariage ou groupe à conduire à l’aéroport : AutoCar Dour transporte votre groupe au départ de Dour et du Hainaut, chauffeur compris, sur devis.',
+      img: 'coach',
+      imgAlt: 'Autocar de tourisme à la tombée du jour',
       sections: [
         {
-          h2: 'Un service de transport pensé pour Dour et ses villages',
-          html: `<p>Dour est une commune étendue : entre le centre, Élouges, Wihéries et Blaugies, il y a plus de trente kilomètres carrés de rues, de hameaux et de campagne aux portes du Parc naturel des Hauts-Pays. Quand il faut rejoindre un aéroport à l’aube, attraper une correspondance à Mons ou rentrer d’un événement tard le soir, les solutions ne sont pas toujours évidentes.</p>
-<p>AutoCar Dour s’adresse aux habitants, aux entreprises et aux visiteurs qui cherchent un <a href="{{chauffeur}}">chauffeur privé à Dour</a> pour un trajet précis, organisé à l’avance. Vous indiquez votre point de départ, votre destination et votre horaire ; nous vous répondons avec une proposition claire, avant toute réservation.</p>
-<p>Chaque demande est traitée individuellement. Il n’y a ni grille tarifaire automatique ni formule imposée : le devis tient compte de la distance, de l’horaire, du nombre de passagers et de vos contraintes.</p>`,
+          h2: 'Votre autocar avec chauffeur, au départ de Dour',
+          html: `<p>Déplacer un groupe demande de l’organisation : un point de rendez-vous, un horaire tenu, un véhicule adapté et un chauffeur qui connaît la route. C’est le métier d’AutoCar Dour. Vous nous décrivez votre sortie ; nous vous proposons un <a href="{{coach}}">autocar avec chauffeur</a> pour la réaliser.</p>
+<p>Nos demandes viennent d’écoles, de clubs sportifs, d’associations, de comités des fêtes, d’entreprises et de familles qui organisent un événement. Au départ de Dour, d’Élouges, de Wihéries, de Blaugies ou des communes voisines du Borinage et des Hauts-Pays, le groupe est pris en charge à l’adresse convenue et déposé à destination — en Belgique comme dans le nord de la France.</p>
+<p>Chaque demande est traitée individuellement. Il n’y a ni grille tarifaire automatique ni formule imposée : le devis tient compte du nombre de passagers, de la distance, de la durée de mise à disposition et des horaires.</p>`,
         },
         {
-          h2: 'Pour quels trajets nous contacter ?',
-          lead: 'Les demandes les plus courantes au départ de Dour et des communes voisines.',
-          cards: ['chauffeur', 'airport', 'stations', 'events', 'festival', 'business'],
+          h2: 'Pour quels déplacements louer un autocar ?',
+          lead: 'Les demandes les plus courantes au départ de Dour et du Hainaut.',
+          cards: ['coach', 'groups', 'schools', 'airport', 'events', 'business'],
         },
         {
           h2: 'Comment se passe une demande ?',
           steps: [
-            ['Vous décrivez votre trajet', 'Via le <a href="{{contact}}">formulaire de devis</a> ou par e-mail : date, heure, adresses de départ et d’arrivée, nombre de passagers, bagages éventuels.'],
+            ['Vous décrivez votre sortie', 'Via le <a href="{{contact}}">formulaire de devis</a> ou par e-mail : date, horaires, lieu de départ, destination, nombre de passagers et programme de la journée.'],
             ['Vous recevez une proposition', 'Nous vous répondons par e-mail avec les conditions du trajet et son prix. Vous êtes libre d’accepter, d’ajuster ou de décliner.'],
             ['Le trajet est confirmé', 'Une fois la proposition acceptée, l’heure et le lieu de prise en charge sont confirmés par écrit.'],
           ],
         },
         {
           h2: 'Dour, Blaugies, Wihéries, Élouges… et au-delà',
-          html: `<p>Notre zone de départ naturelle couvre les quatre localités de l’entité de Dour (code postal 7370) et les communes voisines du Borinage et des Hauts-Pays. Les destinations les plus demandées sont <a href="{{mons}}">Mons</a>, <a href="{{brussels}}">Bruxelles</a> et, de l’autre côté de la frontière, <a href="{{valenciennes}}">Valenciennes</a>.</p>
-<p>Pour savoir si votre commune est concernée, consultez la page <a href="{{hainaut}}">chauffeur privé dans le Hainaut</a>. Et si vous venez à Dour pour la première fois, notre page <a href="{{guide}}">Découvrir Dour</a> présente les lieux à connaître, du terril Saint-Antoine au RAVeL des Hauts-Pays.</p>`,
+          html: `<p>Notre zone de départ naturelle couvre les quatre localités de l’entité de Dour (code postal 7370) et les communes voisines du Borinage et des Hauts-Pays. Les destinations, elles, vont bien au-delà : <a href="{{mons}}">Mons</a>, <a href="{{brussels}}">Bruxelles</a>, la côte, les parcs de loisirs ou, de l’autre côté de la frontière, <a href="{{valenciennes}}">Valenciennes</a> et Lille.</p>
+<p>Pour savoir si votre commune est concernée, consultez la page <a href="{{hainaut}}">location d’autocar dans le Hainaut</a>. Et si vous venez à Dour pour la première fois, notre page <a href="{{guide}}">Découvrir Dour</a> présente les lieux à connaître, du terril Saint-Antoine au RAVeL des Hauts-Pays.</p>`,
+        },
+        {
+          h2: 'Et pour quelques passagers seulement ?',
+          html: `<p>Tous les déplacements ne justifient pas un autocar. Pour une personne ou une petite famille qui doit rejoindre une gare, un aéroport ou un rendez-vous, voyez notre page <a href="{{chauffeur}}">chauffeur privé à Dour</a>.</p>`,
         },
       ],
       faq: [
-        ['Comment réserver un trajet avec AutoCar Dour ?', 'Envoyez votre demande via le <a href="{{contact}}">formulaire de devis</a> ou par e-mail à info@autocardour.be. Indiquez la date, l’heure, les adresses et le nombre de passagers : vous recevrez une proposition par e-mail.'],
-        ['Quels sont vos tarifs ?', 'Nous ne publions pas de grille tarifaire. Chaque trajet fait l’objet d’un devis qui dépend de la distance, de l’horaire et du nombre de passagers. Le prix vous est communiqué avant toute confirmation.'],
+        ['Comment louer un autocar avec AutoCar Dour ?', 'Envoyez votre demande via le <a href="{{contact}}">formulaire de devis</a> ou par e-mail à info@autocardour.be. Indiquez la date, les horaires, le lieu de départ, la destination et le nombre de passagers : vous recevrez une proposition par e-mail.'],
+        ['Quel est le prix de la location d’un autocar avec chauffeur ?', 'Nous ne publions pas de grille tarifaire. Le devis dépend du nombre de passagers, de la distance, de la durée de mise à disposition et des horaires. Le prix vous est communiqué avant toute confirmation.'],
+        ['Pour combien de personnes ?', 'Indiquez le nombre exact de passagers, accompagnateurs compris : la proposition est établie en fonction de la taille de votre groupe.'],
         ['Desservez-vous uniquement Dour ?', 'Dour, Blaugies, Wihéries et Élouges constituent notre zone de départ principale, mais les demandes au départ des communes voisines du Hainaut sont également étudiées.'],
-        ['Peut-on réserver pour quelqu’un d’autre ?', 'Oui. Il suffit de préciser dans votre demande le nom du passager et un moyen de le joindre le jour du trajet.'],
       ],
+    },
+
+    /* ------------------------------------------------------------ */
+    coach: {
+      slug: 'location-autocar-avec-chauffeur',
+      nav: 'Location autocar',
+      card: 'Aller simple, aller-retour ou mise à disposition à la journée : le fonctionnement et ce qui fait le prix.',
+      service: 'Location d’autocar avec chauffeur',
+      title: 'Louer un autocar avec chauffeur : devis, prix et conseils',
+      desc: 'Comment louer un autocar avec chauffeur au départ de Dour et du Hainaut : formules, éléments du prix, temps de conduite du chauffeur, préparation du devis.',
+      eyebrow: 'Autocar + chauffeur',
+      h1: 'Location d’autocar avec chauffeur : comment ça se passe',
+      lead: 'Vous réservez le véhicule et son chauffeur professionnel pour votre groupe. Voici ce que comprend la location, ce qui en détermine le prix et comment préparer une demande de devis efficace.',
+      img: 'coachSide',
+      imgAlt: 'Autocar stationné le long d’un trottoir',
+      sections: [
+        {
+          h2: 'Ce que comprend la location',
+          html: `<p>Louer un autocar avec chauffeur, c’est réserver à la fois un véhicule et le professionnel qui le conduit. Vous n’avez rien à gérer côté conduite : itinéraire, stationnement et respect des temps de repos relèvent du chauffeur. Votre rôle est de définir le programme et de réunir votre groupe à l’heure.</p>
+<p>Selon votre sortie, plusieurs formules sont possibles :</p>
+<ul>
+<li><strong>le transfert simple</strong> : un aller d’un point A à un point B, par exemple de Dour vers un <a href="{{airport}}">aéroport</a> ;</li>
+<li><strong>l’aller-retour</strong> : dépose le matin, reprise le soir, l’autocar ne restant pas sur place entre les deux ;</li>
+<li><strong>la mise à disposition</strong> : l’autocar et le chauffeur accompagnent le groupe toute la journée et assurent les déplacements entre plusieurs étapes ;</li>
+<li><strong>le voyage de plusieurs jours</strong>, à étudier au cas par cas.</li>
+</ul>`,
+        },
+        {
+          h2: 'Ce qui détermine le prix',
+          html: `<p>Il n’existe pas de « prix au kilomètre » unique : un devis d’autocar combine plusieurs éléments.</p>
+<ul>
+<li><strong>La distance totale</strong>, y compris les trajets du véhicule à vide avant et après le service.</li>
+<li><strong>La durée de mise à disposition</strong> : un aller-retour avec dépose et reprise n’est pas une journée complète avec le chauffeur sur place.</li>
+<li><strong>Les horaires</strong> : un départ à l’aube ou un retour de nuit pèse sur l’organisation.</li>
+<li><strong>Le nombre de jours</strong> et, pour un voyage de plusieurs jours, l’hébergement et les repas du chauffeur.</li>
+<li><strong>Les frais liés à l’itinéraire</strong>, comme d’éventuels péages ou stationnements payants.</li>
+</ul>
+<p>Tous ces éléments sont détaillés dans le devis que vous recevez par e-mail. Vous connaissez ainsi le prix avant de confirmer.</p>`,
+        },
+        {
+          h2: 'Les temps de conduite, à intégrer dès le départ',
+          html: `<p>Les chauffeurs d’autocar sont soumis à la réglementation européenne sur les temps de conduite et de repos. En résumé, après quatre heures et demie de conduite, une pause de 45 minutes est obligatoire ; la durée de conduite journalière est en principe limitée à neuf heures, et un repos quotidien doit être respecté entre deux journées de travail.</p>
+<p>Concrètement, cela compte surtout pour les longues journées : une excursion lointaine avec un aller et un retour dans la même journée peut nécessiter des pauses supplémentaires, un second chauffeur ou une nuit sur place. Décrivez votre programme complet dès la demande : nous vous indiquons s’il est réalisable tel quel ou ce qu’il faut adapter.</p>`,
+        },
+        {
+          h2: 'Préparer une demande de devis',
+          html: `<ul>
+<li>la <strong>date</strong> et les <strong>horaires</strong> souhaités : départ, arrivée, retour ;</li>
+<li>l’<strong>adresse de prise en charge</strong> — ou les différents points de ramassage ;</li>
+<li>la <strong>destination</strong> et les éventuelles étapes ;</li>
+<li>le <strong>nombre de passagers</strong>, accompagnateurs compris ;</li>
+<li>les <strong>besoins particuliers</strong> : bagages volumineux, matériel, passagers à mobilité réduite.</li>
+</ul>
+<p>Pour une sortie scolaire, voyez aussi <a href="{{schools}}">voyages scolaires en autocar</a> ; pour un club ou une association, <a href="{{groups}}">excursions de groupe</a>.</p>`,
+        },
+      ],
+      faq: [
+        ['Peut-on louer un autocar sans chauffeur ?', 'Notre service est une location avec chauffeur : le véhicule est toujours conduit par un chauffeur professionnel.'],
+        ['Le chauffeur peut-il rester avec le groupe toute la journée ?', 'Oui, c’est le principe de la mise à disposition. Décrivez le programme de la journée pour que le devis en tienne compte, temps de repos du chauffeur compris.'],
+        ['Peut-on organiser un voyage de plusieurs jours ?', 'Ces demandes sont étudiées au cas par cas. L’hébergement et les repas du chauffeur font partie des éléments précisés dans le devis.'],
+        ['Combien de temps à l’avance faut-il réserver un autocar ?', 'Le plus tôt possible, en particulier pour les samedis, les mois de mai et juin, très demandés pour les sorties scolaires et associatives, et la période du Dour Festival.'],
+      ],
+      related: ['groups', 'schools', 'hainaut'],
+    },
+
+    /* ------------------------------------------------------------ */
+    groups: {
+      slug: 'excursions-groupe-autocar',
+      nav: 'Excursions de groupe',
+      card: 'Clubs, associations, seniors, comités : une journée de sortie en autocar, sans que personne ne conduise.',
+      service: 'Excursions de groupe en autocar au départ de Dour',
+      title: 'Excursion en autocar au départ de Dour – clubs, associations',
+      desc: 'Organisez une excursion de groupe en autocar au départ de Dour : clubs sportifs, associations, seniors, comités des fêtes. Idées de destinations et conseils.',
+      eyebrow: 'Clubs · associations · comités',
+      h1: 'Excursions de groupe en autocar au départ de Dour',
+      lead: 'Un club de foot qui se déplace pour un tournoi, une amicale de pensionnés en sortie à la mer, un comité qui emmène ses membres au marché de Noël : tout le monde voyage ensemble, et personne ne prend le volant.',
+      img: 'coach',
+      imgAlt: 'Autocar de tourisme à la tombée du jour',
+      sections: [
+        {
+          h2: 'Qui organise des sorties en autocar ?',
+          html: `<p>Dans une commune comme Dour, la vie associative est riche, et l’autocar reste le moyen le plus simple de faire voyager un groupe entier. Les demandes que nous recevons viennent notamment :</p>
+<ul>
+<li>des <strong>clubs sportifs</strong> : déplacements pour un match, un tournoi, un stage ou une compétition ;</li>
+<li>des <strong>associations et amicales</strong> : sorties culturelles, voyages annuels, visites ;</li>
+<li>des <strong>groupes de seniors</strong>, pour qui le confort et l’absence de correspondances comptent particulièrement ;</li>
+<li>des <strong>comités des fêtes et mouvements de jeunesse</strong> ;</li>
+<li>des <strong>familles</strong> qui réunissent leurs proches pour une grande occasion — voir aussi <a href="{{events}}">transport pour événements</a>.</li>
+</ul>`,
+        },
+        {
+          h2: 'Quelques idées de destinations au départ de Dour',
+          html: `<p>Depuis l’ouest du Hainaut, de nombreuses destinations se font facilement dans la journée. À titre d’exemples :</p>
+<h3>Dans le Hainaut</h3>
+<p>Le parc animalier Pairi Daiza à Brugelette, le site minier du Grand-Hornu, le centre historique de <a href="{{mons}}">Mons</a>, le site charbonnier du Bois-du-Luc à La Louvière ou le PASS, parc d’aventures scientifiques à Frameries.</p>
+<h3>En Belgique</h3>
+<p><a href="{{brussels}}">Bruxelles</a> et ses musées, Bruges et Gand, la côte belge pour une journée à la mer, ou les Ardennes pour une sortie nature.</p>
+<h3>En France voisine</h3>
+<p><a href="{{valenciennes}}">Valenciennes</a>, Lille et ses marchés — notamment en période de Noël —, ou la côte d’Opale pour les groupes prêts à partir tôt.</p>
+<p>Pour les destinations les plus éloignées, tenez compte des temps de conduite et de repos du chauffeur, expliqués sur la page <a href="{{coach}}">location d’autocar avec chauffeur</a>.</p>`,
+        },
+        {
+          h2: 'Organiser la journée sans stress',
+          html: `<ul>
+<li><strong>Un ou plusieurs points de ramassage ?</strong> Un seul point de rendez-vous simplifie tout. Si des membres habitent Élouges, Wihéries ou Blaugies, plusieurs arrêts peuvent être prévus : indiquez-les dans la demande.</li>
+<li><strong>Un horaire réaliste.</strong> Prévoyez le temps d’embarquement, les pauses et une marge pour le retour.</li>
+<li><strong>Le nombre exact de participants</strong>, à confirmer quelques jours avant la sortie.</li>
+<li><strong>Une personne de contact</strong> joignable le jour même, qui fait le lien avec le chauffeur.</li>
+</ul>
+<p>Votre sortie concerne une école ? La page <a href="{{schools}}">voyages scolaires en autocar</a> détaille les points spécifiques.</p>`,
+        },
+      ],
+      faq: [
+        ['Peut-on prévoir plusieurs arrêts pour prendre les participants ?', 'Oui. Listez les points de ramassage et le nombre de personnes à chaque arrêt : l’itinéraire et l’horaire de départ sont établis en conséquence.'],
+        ['Le chauffeur reste-t-il sur place pendant la visite ?', 'Selon la formule choisie, l’autocar peut rester à disposition du groupe ou revenir à l’heure convenue. Précisez le programme de la journée dans votre demande.'],
+        ['Travaillez-vous avec les parcs et sites cités ?', 'Non, ces destinations sont données à titre d’exemple. Les entrées et réservations sur place restent à la charge de l’organisateur.'],
+      ],
+      related: ['coach', 'schools', 'events'],
+    },
+
+    /* ------------------------------------------------------------ */
+    schools: {
+      slug: 'voyages-scolaires-autocar',
+      nav: 'Voyages scolaires',
+      card: 'Excursions pédagogiques, classes de dépaysement, activités sportives : le transport des élèves en autocar.',
+      service: 'Transport scolaire en autocar au départ de Dour',
+      title: 'Voyages scolaires en autocar – écoles de Dour et du Hainaut',
+      desc: 'Transport en autocar pour les écoles de Dour et du Hainaut : excursions pédagogiques, classes de dépaysement, sorties sportives. Conseils et demande de devis.',
+      eyebrow: 'Écoles · élèves · enseignants',
+      h1: 'Voyages scolaires en autocar',
+      lead: 'Une visite de musée, une journée au parc, un départ en classes de dépaysement : pour les écoles fondamentales et secondaires de la région, l’autocar avec chauffeur reste la solution de référence.',
+      sections: [
+        {
+          h2: 'Les sorties scolaires les plus courantes',
+          html: `<ul>
+<li><strong>Les excursions pédagogiques d’une journée</strong> : musées, sites historiques, parcs scientifiques ;</li>
+<li><strong>les classes de dépaysement</strong> — classes vertes, de mer ou de neige — avec un aller en début de séjour et un retour quelques jours plus tard ;</li>
+<li><strong>les activités sportives</strong> : tournois interscolaires, journées sportives, sorties d’escalade ou de kayak ;</li>
+<li><strong>les voyages de fin d’année</strong> et les sorties de rhétos.</li>
+</ul>`,
+        },
+        {
+          h2: 'Des destinations pédagogiques proches de Dour',
+          html: `<p>La région offre de quoi nourrir bien des projets de classe, sans longues heures de route :</p>
+<ul>
+<li>le <strong>Grand-Hornu</strong> et le <strong>Bois-du-Luc</strong>, deux des quatre sites miniers majeurs de Wallonie inscrits au patrimoine mondial de l’Unesco — idéal pour aborder l’histoire du Borinage ;</li>
+<li>le <strong>PASS</strong> à Frameries, parc consacré aux sciences ;</li>
+<li><strong>Mons</strong>, son beffroi et ses musées — voir <a href="{{mons}}">transport Dour – Mons</a> ;</li>
+<li>le <strong>Parc naturel des Hauts-Pays</strong>, tout proche, pour les sorties nature — présenté sur la page <a href="{{guide}}">Découvrir Dour</a> ;</li>
+<li><a href="{{brussels}}">Bruxelles</a> et ses institutions, pour les élèves du secondaire.</li>
+</ul>`,
+        },
+        {
+          h2: 'Ce que l’école doit prévoir',
+          html: `<ul>
+<li>le <strong>nombre d’élèves et d’accompagnateurs</strong>, pour un véhicule adapté au groupe ;</li>
+<li>l’<strong>horaire de la journée</strong>, en tenant compte des heures de cours et de l’accueil extrascolaire au retour ;</li>
+<li>le <strong>lieu de départ</strong> : cour de l’école, parking ou arrêt proche ;</li>
+<li>une <strong>liste des participants</strong> et un enseignant référent joignable le jour même ;</li>
+<li>les <strong>besoins particuliers</strong>, notamment pour un élève à mobilité réduite.</li>
+</ul>
+<p>Le port de la ceinture de sécurité est obligatoire pour les passagers lorsque les sièges en sont équipés : un rappel aux élèves avant le départ est toujours utile.</p>
+<p>Pour les règles générales de la location — formules, prix, temps de conduite —, voyez <a href="{{coach}}">location d’autocar avec chauffeur</a>.</p>`,
+        },
+      ],
+      faq: [
+        ['Faut-il réserver longtemps à l’avance pour un voyage scolaire ?', 'Oui, idéalement dès que la date est fixée. Les mois de mai et juin sont les plus chargés pour les sorties scolaires.'],
+        ['Pouvez-vous établir un devis au nom de l’école ou du pouvoir organisateur ?', 'Oui. Indiquez dans votre demande les coordonnées de facturation et les références éventuelles demandées par l’école.'],
+        ['Assurez-vous les classes de dépaysement de plusieurs jours ?', 'L’aller et le retour d’un séjour peuvent être réservés comme deux trajets distincts. Indiquez les deux dates, le lieu de séjour et le nombre de participants.'],
+      ],
+      related: ['coach', 'groups', 'guide'],
     },
 
     /* ------------------------------------------------------------ */
@@ -141,8 +316,8 @@ export default {
         },
         {
           h2: 'Au départ de tous les villages de l’entité',
-          html: `<p>La prise en charge peut se faire à Dour-centre comme dans les autres localités de la commune : <strong>Élouges</strong>, côté plaine de la Machine à Feu ; <strong>Wihéries</strong>, vers Quiévrain et la frontière ; <strong>Blaugies</strong>, au bord du Parc naturel des Hauts-Pays. Les demandes venant des communes voisines sont détaillées sur la page <a href="{{hainaut}}">chauffeur privé dans le Hainaut</a>.</p>
-<p>Vous organisez un déplacement pour une société plutôt qu’à titre personnel ? Consultez la page <a href="{{business}}">transport pour les entreprises</a>.</p>`,
+          html: `<p>La prise en charge peut se faire à Dour-centre comme dans les autres localités de la commune : <strong>Élouges</strong>, côté plaine de la Machine à Feu ; <strong>Wihéries</strong>, vers Quiévrain et la frontière ; <strong>Blaugies</strong>, au bord du Parc naturel des Hauts-Pays. Les communes voisines sont détaillées sur la page <a href="{{hainaut}}">zone desservie</a>.</p>
+<p>Vous êtes plus nombreux ? Pour un groupe, une <a href="{{coach}}">location d’autocar avec chauffeur</a> est souvent plus adaptée. Et pour un déplacement professionnel, consultez <a href="{{business}}">transport pour les entreprises</a>.</p>`,
         },
       ],
       faq: [
@@ -157,13 +332,13 @@ export default {
     airport: {
       slug: 'transfert-aeroport-dour',
       nav: 'Transfert aéroport',
-      card: 'Charleroi, Bruxelles-Zaventem ou Lille : départ de chez vous, arrivée devant le terminal.',
-      service: 'Transfert aéroport depuis Dour',
-      title: 'Transfert aéroport depuis Dour – Charleroi, Zaventem, Lille',
-      desc: 'Transfert vers les aéroports de Charleroi, Bruxelles-Zaventem et Lille au départ de Dour et environs. Prise en charge à domicile, devis par e-mail.',
+      card: 'Charleroi, Bruxelles-Zaventem ou Lille : tout le groupe et ses bagages, directement devant le terminal.',
+      service: 'Transfert aéroport en autocar depuis Dour',
+      title: 'Transfert aéroport en autocar depuis Dour – Charleroi, Zaventem',
+      desc: 'Transfert de groupe en autocar vers les aéroports de Charleroi, Bruxelles-Zaventem et Lille au départ de Dour et du Hainaut. Bagages compris, devis par e-mail.',
       eyebrow: 'Aéroports belges et Lille',
       h1: 'Transfert aéroport depuis Dour',
-      lead: 'Partez de chez vous à l’heure prévue et arrivez directement devant le terminal, sans parking longue durée ni correspondances avec vos valises.',
+      lead: 'Un voyage de groupe, une équipe sportive, des invités de mariage ou une famille nombreuse : partez ensemble à l’heure prévue et arrivez directement devant le terminal, avec tous vos bagages.',
       img: 'airport',
       imgAlt: 'Hall de départ d’un aéroport',
       sections: [
@@ -191,7 +366,8 @@ export default {
         },
         {
           h2: 'Et pour le retour ?',
-          html: `<p>Vous pouvez demander l’aller seul, le retour seul ou les deux. Pour un retour, la prise en charge se fait à la sortie de la zone d’arrivée ; le numéro de vol permet d’ajuster l’horaire si l’avion a du retard. Les voyageurs d’affaires réguliers trouveront plus d’informations sur la page <a href="{{business}}">transport pour les entreprises</a>.</p>`,
+          html: `<p>Vous pouvez demander l’aller seul, le retour seul ou les deux. Pour un retour, la prise en charge se fait à la sortie de la zone d’arrivée ; le numéro de vol permet d’ajuster l’horaire si l’avion a du retard.</p>
+<p>Pour un groupe, l’autocar évite de répartir les voyageurs dans plusieurs voitures et de coordonner plusieurs arrivées : tout le monde embarque au même point de rendez-vous, à Dour ou ailleurs dans la région. Pour une ou deux personnes seulement, voyez plutôt <a href="{{chauffeur}}">chauffeur privé à Dour</a>. Les entreprises trouveront plus d’informations sur la page <a href="{{business}}">transport pour les entreprises</a>.</p>`,
         },
       ],
       faq: [
@@ -376,10 +552,10 @@ export default {
     events: {
       slug: 'transport-evenements-dour',
       nav: 'Transport événements',
-      card: 'Mariages, fêtes de famille, concerts, soirées : un aller et un retour organisés à l’avance.',
-      service: 'Transport pour événements à Dour',
-      title: 'Transport pour événements à Dour – mariages, fêtes, soirées',
-      desc: 'Mariage, anniversaire, concert ou soirée d’entreprise dans la région de Dour : organisez l’aller et le retour de vos invités avec un chauffeur. Sur devis.',
+      card: 'Mariages, fêtes de famille, concerts, soirées : vos invités transportés ensemble en autocar, aller et retour.',
+      service: 'Transport en autocar pour événements à Dour',
+      title: 'Autocar pour mariage et événements à Dour – transport d’invités',
+      desc: 'Mariage, anniversaire, concert ou soirée d’entreprise dans la région de Dour : un autocar avec chauffeur pour l’aller et le retour de vos invités. Sur devis.',
       eyebrow: 'Mariages · fêtes · concerts',
       h1: 'Transport pour événements à Dour et dans la région',
       lead: 'Le jour d’un événement, personne ne devrait avoir à choisir entre profiter de la soirée et reprendre le volant. Organisez les trajets à l’avance.',
@@ -390,7 +566,7 @@ export default {
           h2: 'Pour quels événements ?',
           html: `<p>Un événement réussi tient aussi à sa logistique. Voici les situations pour lesquelles un transport organisé fait la différence.</p>
 <h3>Mariages et fêtes de famille</h3>
-<p>Entre la maison communale, la cérémonie, la séance photo et la salle, une journée de mariage multiplie les déplacements. Un trajet dédié peut être prévu pour les mariés, pour des parents âgés ou pour des invités venus de loin et logés dans la région. Communions, anniversaires et jubilés posent les mêmes questions, à plus petite échelle.</p>
+<p>Entre la maison communale, la cérémonie, la séance photo et la salle, une journée de mariage multiplie les déplacements. Un autocar peut réunir les invités en un seul convoi — et surtout les ramener en fin de soirée, sans que personne ne reprenne le volant. Il peut aussi faire la navette entre les hôtels de la région et la salle pour les invités venus de loin. Communions, anniversaires et jubilés posent les mêmes questions, à plus petite échelle.</p>
 <h3>Concerts, festivals et sorties</h3>
 <p>Un concert à Mons, un spectacle à Bruxelles, un match à Valenciennes : l’aller est rarement le problème, c’est le retour tardif qui l’est. Réserver les deux trajets vous évite de chercher une solution à minuit. Pour le grand rendez-vous de juillet, voyez la page consacrée au <a href="{{festival}}">transport pour le Dour Festival</a>.</p>
 <h3>Événements professionnels</h3>
@@ -424,7 +600,7 @@ export default {
     festival: {
       slug: 'transport-dour-festival',
       nav: 'Transport Dour Festival',
-      card: 'Rejoindre la plaine de la Machine à Feu depuis une gare, un aéroport ou votre logement.',
+      card: 'Groupes de festivaliers : rejoindre la plaine de la Machine à Feu depuis une gare, un aéroport ou votre logement.',
       service: 'Transport privé pour le Dour Festival',
       title: 'Transport pour le Dour Festival 2027 – chauffeur privé',
       desc: 'Rejoindre le Dour Festival depuis l’aéroport, une gare ou votre logement : transport privé vers la plaine de la Machine à Feu. Service indépendant, sur devis.',
@@ -445,7 +621,7 @@ export default {
 <li><strong>Vous arrivez en train</strong> à Mons, Saint-Ghislain, Valenciennes ou Bruxelles-Midi — voir <a href="{{stations}}">transport vers les gares</a>.</li>
 <li><strong>Vous logez hors du site</strong>, dans un hôtel, un gîte ou chez l’habitant dans la région, et souhaitez des allers-retours quotidiens sans conduire.</li>
 <li><strong>Vous repartez en décalé</strong>, tôt le dernier matin ou en pleine nuit, quand les solutions collectives sont saturées ou inexistantes.</li>
-<li><strong>Vous venez en petit groupe</strong> et préférez partager un seul trajet direct.</li>
+<li><strong>Vous venez en groupe</strong> — bande d’amis, association, voyage organisé — et préférez un seul autocar direct plutôt qu’une série de navettes.</li>
 </ul>`,
         },
         {
@@ -477,13 +653,13 @@ export default {
     business: {
       slug: 'transport-entreprises-dour',
       nav: 'Transport entreprises',
-      card: 'Visiteurs, collaborateurs, séminaires : des déplacements professionnels organisés par écrit.',
-      service: 'Transport privé pour les entreprises à Dour',
-      title: 'Transport pour entreprises à Dour et dans le Borinage',
-      desc: 'Transport de collaborateurs, de visiteurs et de clients pour les entreprises de Dour et du Borinage : aéroports, gares, réunions, séminaires. Devis par e-mail.',
-      eyebrow: 'Sociétés · indépendants · institutions',
-      h1: 'Transport privé pour les entreprises',
-      lead: 'Un client à accueillir à l’aéroport, une équipe à conduire à un salon, un auditeur attendu sur site : confiez-nous le trajet et concentrez-vous sur le rendez-vous.',
+      card: 'Équipes, séminaires, salons, visiteurs : les déplacements de groupe de votre entreprise en autocar.',
+      service: 'Location d’autocar avec chauffeur pour les entreprises',
+      title: 'Autocar avec chauffeur pour entreprises – Dour et Borinage',
+      desc: 'Location d’autocar avec chauffeur pour les entreprises de Dour et du Borinage : séminaires, salons, team buildings, navettes de personnel, accueil de visiteurs.',
+      eyebrow: 'Sociétés · institutions · indépendants',
+      h1: 'Transport en autocar pour les entreprises',
+      lead: 'Une équipe à conduire à un salon, un séminaire à l’extérieur, un team building, une délégation de visiteurs à accueillir : votre personnel voyage ensemble, et vous vous concentrez sur le rendez-vous.',
       img: 'interior',
       imgAlt: 'Intérieur soigné d’une voiture',
       sections: [
@@ -491,9 +667,10 @@ export default {
           h2: 'Les besoins des entreprises de la région',
           html: `<p>Les entreprises de Dour, d’Élouges et des zones d’activité du Borinage reçoivent régulièrement des personnes qui ne connaissent pas la région et ne disposent pas d’un véhicule sur place. Les situations les plus fréquentes :</p>
 <ul>
-<li><strong>Accueil de visiteurs</strong> — clients, fournisseurs, auditeurs, techniciens — à l’<a href="{{airport}}">aéroport</a> ou en <a href="{{stations}}">gare</a>, puis trajet jusqu’au site ;</li>
-<li><strong>Déplacements de collaborateurs</strong> vers une réunion à <a href="{{brussels}}">Bruxelles</a>, <a href="{{mons}}">Mons</a> ou <a href="{{valenciennes}}">Valenciennes</a> ;</li>
-<li><strong>Salons et séminaires</strong>, avec un aller et un retour communs pour l’équipe ;</li>
+<li><strong>Salons et séminaires</strong>, avec un aller et un retour communs pour toute l’équipe, par exemple vers <a href="{{brussels}}">Bruxelles</a> ou Lille ;</li>
+<li><strong>Team buildings et sorties d’entreprise</strong>, avec un autocar à disposition pour la journée ;</li>
+<li><strong>Navettes de personnel</strong> ponctuelles, lors d’un déménagement de site, d’un chantier ou d’une indisponibilité de parking ;</li>
+<li><strong>Accueil de délégations</strong> — clients, fournisseurs, auditeurs — à l’<a href="{{airport}}">aéroport</a> ou en <a href="{{stations}}">gare</a>, puis trajet jusqu’au site ;</li>
 <li><strong>Événements internes</strong> : repas d’équipe, fête du personnel, inauguration — voir aussi <a href="{{events}}">transport pour événements</a>.</li>
 </ul>`,
         },
@@ -510,7 +687,7 @@ export default {
         {
           h2: 'Besoins ponctuels ou réguliers',
           html: `<p>Certaines sociétés nous écrivent une fois par an, d’autres ont des visiteurs chaque mois. Dans les deux cas, chaque trajet fait l’objet d’une demande et d’une confirmation écrites. Si vos besoins sont récurrents, décrivez-les dans votre premier message : nous verrons ensemble comment y répondre au mieux.</p>
-<p>Les indépendants et professions libérales peuvent bien sûr utiliser le service de la même façon — voir <a href="{{chauffeur}}">chauffeur privé à Dour</a>.</p>`,
+<p>Pour un seul visiteur ou une réunion à deux, un <a href="{{chauffeur}}">chauffeur privé</a> suffit souvent. Les formules et ce qui détermine le prix d’un autocar sont expliqués sur la page <a href="{{coach}}">location d’autocar avec chauffeur</a>.</p>`,
         },
       ],
       faq: [
@@ -523,14 +700,14 @@ export default {
 
     /* ------------------------------------------------------------ */
     hainaut: {
-      slug: 'chauffeur-prive-hainaut',
+      slug: 'location-autocar-hainaut',
       nav: 'Zone desservie',
       card: 'Dour et ses villages, le Borinage, les Hauts-Pays : les communes au départ desquelles nous intervenons.',
-      service: 'Chauffeur privé dans le Hainaut',
-      title: 'Chauffeur privé dans le Hainaut – Dour, Borinage, Hauts-Pays',
-      desc: 'Chauffeur privé dans l’ouest du Hainaut : Dour, Élouges, Wihéries, Blaugies et les communes voisines du Borinage et des Hauts-Pays. Découvrez la zone desservie.',
+      service: 'Location d’autocar avec chauffeur dans le Hainaut',
+      title: 'Location autocar dans le Hainaut – Dour, Borinage, Hauts-Pays',
+      desc: 'Location d’autocar avec chauffeur dans l’ouest du Hainaut : Dour, Élouges, Wihéries, Blaugies et les communes voisines du Borinage et des Hauts-Pays.',
       eyebrow: 'Hainaut · Wallonie',
-      h1: 'Chauffeur privé dans le Hainaut : notre zone autour de Dour',
+      h1: 'Location d’autocar dans le Hainaut : notre zone autour de Dour',
       lead: 'AutoCar Dour est ancré à Dour, à l’ouest de la province de Hainaut, entre le Borinage, les Hauts-Pays et la frontière française.',
       sections: [
         {
@@ -542,7 +719,7 @@ export default {
 <li><strong>Wihéries</strong> — à l’ouest, tournée vers Quiévrain et la France.</li>
 <li><strong>Blaugies</strong> — au sud, le village le plus rural, en lisière du Parc naturel des Hauts-Pays.</li>
 </ul>
-<p>Partout dans l’entité, la prise en charge se fait à votre adresse. Pour en savoir plus sur ces villages, lisez <a href="{{guide}}">Découvrir Dour</a>.</p>`,
+<p>Partout dans l’entité, la prise en charge se fait au point convenu : cour d’école, local du club, parking, salle ou domicile. Pour en savoir plus sur ces villages, lisez <a href="{{guide}}">Découvrir Dour</a>.</p>`,
         },
         {
           h2: 'Les communes voisines',
@@ -556,7 +733,7 @@ export default {
         {
           h2: 'Vers où peut-on aller ?',
           lead: 'La zone de départ est locale ; les destinations, elles, dépassent largement le Hainaut.',
-          cards: ['mons', 'brussels', 'valenciennes', 'airport', 'stations'],
+          cards: ['groups', 'schools', 'airport', 'mons', 'brussels', 'valenciennes'],
         },
         {
           h2: 'Un service local, sur demande',
@@ -568,7 +745,7 @@ export default {
         ['Intervenez-vous à Mons même ?', 'Mons est avant tout une destination fréquente au départ de Dour. Pour un trajet partant de Mons, envoyez votre demande : elle sera étudiée selon les disponibilités.'],
         ['Faites-vous des trajets vers la France ?', 'Oui, notamment vers Valenciennes et le Nord. Voyez la page consacrée au trajet Dour – Valenciennes.'],
       ],
-      related: ['chauffeur', 'guide', 'mons'],
+      related: ['coach', 'groups', 'guide'],
     },
 
     /* ------------------------------------------------------------ */
@@ -609,7 +786,7 @@ export default {
         {
           h2: 'Venir et se déplacer à Dour',
           html: `<p>Dour est reliée à l’autoroute Mons – Valenciennes, qui met Mons, Bruxelles et le nord de la France à portée de voiture. En revanche, la commune n’a plus de gare voyageurs : les trains s’arrêtent à Saint-Ghislain ou à Mons, et la suite du trajet se fait en bus ou en voiture.</p>
-<p>Pour rejoindre Dour depuis une <a href="{{stations}}">gare</a> ou un <a href="{{airport}}">aéroport</a>, ou pour vous déplacer entre les villages et les sites sans véhicule, vous pouvez faire appel à un <a href="{{chauffeur}}">chauffeur privé</a>. La page <a href="{{hainaut}}">zone desservie</a> précise les communes concernées.</p>`,
+<p>Pour rejoindre Dour depuis une <a href="{{stations}}">gare</a> ou un <a href="{{airport}}">aéroport</a>, ou pour vous déplacer entre les villages et les sites sans véhicule, vous pouvez faire appel à un <a href="{{chauffeur}}">chauffeur privé</a> ou, pour un groupe, à une <a href="{{coach}}">location d’autocar avec chauffeur</a>. La page <a href="{{hainaut}}">zone desservie</a> précise les communes concernées.</p>`,
         },
       ],
       related: ['festival', 'hainaut', 'chauffeur'],

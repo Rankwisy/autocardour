@@ -6,6 +6,8 @@ export const SITE = { name: 'AutoCar Dour' };
 
 /* Temporary stock photography (Unsplash CDN). Replace with real photos when available. */
 export const PHOTOS = {
+  coach: 'photo-1544620347-c4fd4a3d5957',
+  coachSide: 'photo-1557223562-6c77ef16210f',
   hero: 'photo-1610099610040-ab19f3a5ec35',
   chauffeur: 'photo-1558222209-134191edfe0d',
   interior: 'photo-1652860316277-370ca5b1b1df',

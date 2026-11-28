@@ -22,15 +22,15 @@ export default {
     more: 'Learn more',
     faq: 'Frequently asked questions',
     related: 'Related pages',
-    footerAbout: 'Private chauffeur and passenger transport from Dour, Blaugies, Wihéries and Élouges in Hainaut, Belgium.',
+    footerAbout: 'Coach hire with driver and group transport from Dour, Blaugies, Wihéries and Élouges in Hainaut, Belgium.',
   },
 
-  nav: ['chauffeur', 'airport', 'festival', 'business', 'hainaut', 'contact'],
+  nav: ['coach', 'groups', 'schools', 'airport', 'festival', 'contact'],
 
   footer: [
-    ['Services', ['chauffeur', 'airport', 'stations', 'events', 'festival', 'business']],
-    ['Routes', ['mons', 'brussels', 'valenciennes', 'hainaut']],
-    ['Dour', ['guide', 'contact', 'privacy']],
+    ['Coach hire', ['coach', 'groups', 'schools', 'business', 'events', 'festival']],
+    ['Transfers', ['airport', 'stations', 'mons', 'brussels', 'valenciennes', 'chauffeur']],
+    ['Dour', ['hainaut', 'guide', 'contact', 'privacy']],
   ],
 
   form: {
@@ -60,45 +60,216 @@ export default {
     home: {
       slug: '',
       nav: 'Home',
-      title: 'AutoCar Dour – Private Chauffeur & Transfers in Dour, Belgium',
-      desc: 'Private chauffeur, airport transfers and passenger transport to and from Dour in Hainaut, Belgium. Tell us your journey and get a quote by email.',
+      title: 'Coach Hire with Driver in Dour, Belgium – AutoCar Dour',
+      desc: 'Coach hire with driver in Dour and Hainaut, Belgium: group tours, school trips, airport transfers for groups, festivals and corporate travel. Quotes by email.',
       eyebrow: 'Dour · Hainaut · Belgium',
-      h1: 'Private chauffeur and transfers in Dour, Belgium',
-      lead: 'Flying into Belgium, arriving by train or already staying in the area? AutoCar Dour arranges pre-booked journeys to and from Dour and the Hauts-Pays, quoted individually.',
-      img: 'hero',
-      imgAlt: 'Chauffeur-driven car on the road at night',
+      h1: 'Coach hire with driver in Dour, Belgium',
+      lead: 'A tour group arriving in Belgium, a school visiting the Western Front, a team heading to a tournament or wedding guests who need getting home: AutoCar Dour moves your group, driver included, quoted individually.',
+      img: 'coach',
+      imgAlt: 'Touring coach at dusk',
       sections: [
         {
-          h2: 'Getting to Dour is harder than it looks on a map',
-          html: `<p>Dour sits in the far west of Hainaut, in French-speaking Wallonia, right on the French border. It is well placed between Brussels, Lille and Charleroi — yet it has no passenger railway station, and the last stretch of any journey here means a local bus or a car.</p>
-<p>That is where a <a href="{{chauffeur}}">private chauffeur in Dour</a> helps. Whether you are a visitor arriving for the first time, a business traveller with a site meeting, or a resident heading to the airport, you tell us where and when, and we come back to you with a clear proposal before you commit to anything.</p>
-<p>Every request is handled individually. There is no automated price list: your quote reflects the distance, the time of day, the number of passengers and anything specific you need.</p>`,
+          h2: 'Group transport from the edge of Wallonia',
+          html: `<p>Dour sits in the far west of Hainaut, in French-speaking Wallonia, right on the French border. It is well placed between Brussels, Lille and Charleroi — yet it has no passenger railway station, and moving a group here means road transport.</p>
+<p>That is what we do. AutoCar Dour provides <a href="{{coach}}">coach hire with a professional driver</a> for groups starting in Dour and the surrounding area, or arriving from abroad and needing transport on the ground. Schools, sports clubs, associations, companies, tour organisers and wedding parties all use the same approach: you tell us the plan, and we come back with a clear proposal before you commit to anything.</p>
+<p>Every request is handled individually. There is no automated price list: your quote reflects the group size, the distance, how long you need the coach and driver, and the times involved.</p>`,
         },
         {
-          h2: 'What can we help with?',
-          lead: 'The journeys people ask us about most often.',
-          cards: ['airport', 'stations', 'festival', 'chauffeur', 'events', 'business'],
+          h2: 'What do groups hire a coach for?',
+          lead: 'The requests we see most often.',
+          cards: ['coach', 'groups', 'schools', 'airport', 'festival', 'business'],
         },
         {
           h2: 'How booking works',
           steps: [
-            ['Describe your journey', 'Use the <a href="{{contact}}">quote form</a> or email us with the date, time, pick-up and drop-off addresses, passenger numbers and luggage.'],
+            ['Describe your trip', 'Use the <a href="{{contact}}">quote form</a> or email us with the date, times, pick-up point, destination, number of passengers and the plan for the day.'],
             ['Receive a proposal', 'We reply by email with the details of the journey and its price. You are free to accept, adjust or decline.'],
             ['Get your confirmation', 'Once you accept, the pick-up time and place are confirmed in writing.'],
           ],
         },
         {
           h2: 'Dour, its villages and beyond',
-          html: `<p>Our home area is the municipality of Dour (postcode 7370), which includes the villages of Blaugies, Wihéries and Élouges, together with the neighbouring towns of the Borinage and the Hauts-Pays. The most requested destinations are <a href="{{mons}}">Mons</a>, <a href="{{brussels}}">Brussels</a> and, just across the border, <a href="{{valenciennes}}">Valenciennes</a>.</p>
-<p>To see which places we cover, visit <a href="{{hainaut}}">private chauffeur in Hainaut</a>. New to the area? Our <a href="{{guide}}">guide to Dour</a> introduces the slag heaps, greenways and countryside that surround the town.</p>`,
+          html: `<p>Our home area is the municipality of Dour (postcode 7370), which includes the villages of Blaugies, Wihéries and Élouges, together with the neighbouring towns of the Borinage and the Hauts-Pays. Destinations reach much further: <a href="{{mons}}">Mons</a>, <a href="{{brussels}}">Brussels</a>, the Belgian coast, theme parks and, just across the border, <a href="{{valenciennes}}">Valenciennes</a> and Lille.</p>
+<p>To see which places we cover, visit <a href="{{hainaut}}">coach hire in Hainaut</a>. New to the area? Our <a href="{{guide}}">guide to Dour</a> introduces the slag heaps, greenways and countryside that surround the town.</p>`,
+        },
+        {
+          h2: 'Only a few passengers?',
+          html: `<p>Not every journey needs a coach. For one traveller or a small family heading to a station, an airport or an appointment, see our <a href="{{chauffeur}}">private chauffeur service in Dour</a>.</p>`,
         },
       ],
       faq: [
-        ['How do I book a journey with AutoCar Dour?', 'Send your request through the <a href="{{contact}}">quote form</a> or by email to info@autocardour.com. Include the date, time, addresses and number of passengers, and you will receive a proposal by email.'],
-        ['How much does it cost?', 'We do not publish a fixed price list. Each journey is quoted according to distance, time of day and passenger numbers, and you are told the price before anything is confirmed.'],
+        ['How do I hire a coach with AutoCar Dour?', 'Send your request through the <a href="{{contact}}">quote form</a> or by email to info@autocardour.com. Include the date, times, pick-up point, destination and number of passengers, and you will receive a proposal by email.'],
+        ['How much does coach hire with a driver cost?', 'We do not publish a fixed price list. The quote depends on group size, distance, how long the coach and driver are needed, and the times involved. You are told the price before anything is confirmed.'],
+        ['How many people can travel?', 'Tell us the exact number of passengers, including group leaders, and the proposal will be based on the size of your group.'],
         ['Can I write to you in English?', 'Yes. Requests sent to info@autocardour.com are answered in English. French speakers can use our French website, autocardour.be.'],
-        ['Can I book on behalf of someone else?', 'Yes. Just give us the passenger’s name and a way to reach them on the day.'],
       ],
+    },
+
+    /* ------------------------------------------------------------ */
+    coach: {
+      slug: 'coach-hire-with-driver',
+      nav: 'Coach hire',
+      card: 'Transfers, returns or the coach and driver for the whole day: how it works and what goes into the price.',
+      service: 'Coach hire with driver',
+      title: 'Coach Hire with Driver in Belgium – How It Works & Pricing',
+      desc: 'How coach hire with a driver works in Belgium: transfer, return or full-day hire, what drives the price, EU driving-hour rules and how to request a quote.',
+      eyebrow: 'Coach + professional driver',
+      h1: 'Coach hire with driver: how it works',
+      lead: 'You book the vehicle and its professional driver for your group. Here is what the hire includes, what determines the price and how to put together a quote request that gets a precise answer first time.',
+      img: 'coachSide',
+      imgAlt: 'Coach parked at the kerb',
+      sections: [
+        {
+          h2: 'What the hire includes',
+          html: `<p>Hiring a coach with a driver means booking both the vehicle and the professional who drives it. Route-finding, parking and compliance with rest periods are the driver’s job; yours is to set the programme and have the group ready on time.</p>
+<p>Depending on your trip, there are several ways to book:</p>
+<ul>
+<li><strong>a one-way transfer</strong> from A to B — for example from an <a href="{{airport}}">airport</a> to your hotel near Dour;</li>
+<li><strong>a return</strong>: drop-off in the morning, pick-up in the evening, with the coach leaving in between;</li>
+<li><strong>full-day hire</strong>: the coach and driver stay with the group and handle every move between stops;</li>
+<li><strong>a multi-day tour</strong>, looked at case by case.</li>
+</ul>`,
+        },
+        {
+          h2: 'What goes into the price',
+          html: `<p>There is no single “price per kilometre”. A coach quote combines several elements:</p>
+<ul>
+<li><strong>total distance</strong>, including the empty positioning legs before and after the job;</li>
+<li><strong>how long you need the coach</strong>: a drop-off and later pick-up is not the same as a full day with the driver on hand;</li>
+<li><strong>timing</strong>: very early departures and late-night returns affect the planning;</li>
+<li><strong>number of days</strong> and, for tours, the driver’s accommodation and meals;</li>
+<li><strong>route-related costs</strong> such as tolls or paid parking, where they apply.</li>
+</ul>
+<p>Everything is set out in the quote you receive by email, so you know the price before you confirm.</p>`,
+        },
+        {
+          h2: 'Driving hours: plan for them from the start',
+          html: `<p>Coach drivers in Europe are bound by EU rules on driving time and rest. In short: after four and a half hours at the wheel, a 45-minute break is compulsory; daily driving is normally capped at nine hours; and a daily rest period must be taken between working days.</p>
+<p>In practice this matters most for long days. A distant excursion out and back on the same day may need extra breaks, a second driver or an overnight stop. Send us your full programme with your request and we will tell you whether it works as planned or what needs adjusting. Tour operators used to UK rules should note that the EU regulations apply here.</p>`,
+        },
+        {
+          h2: 'Putting together your request',
+          html: `<ul>
+<li>the <strong>date</strong> and <strong>times</strong>: departure, arrival, return;</li>
+<li>the <strong>pick-up address</strong> — or each pick-up point;</li>
+<li>the <strong>destination</strong> and any stops on the way;</li>
+<li>the <strong>number of passengers</strong>, including leaders;</li>
+<li>any <strong>special requirements</strong>: bulky luggage, equipment, passengers with reduced mobility.</li>
+</ul>
+<p>Planning for a school? See <a href="{{schools}}">school trips by coach</a>. For a club, society or tour group, see <a href="{{groups}}">group tours and day trips</a>.</p>`,
+        },
+      ],
+      faq: [
+        ['Can I hire a coach without a driver?', 'Our service is hire with a driver: the vehicle is always driven by a professional driver.'],
+        ['Can the driver stay with the group all day?', 'Yes, that is what full-day hire is for. Describe the day’s programme so that the quote reflects it, including the driver’s rest breaks.'],
+        ['Do you run multi-day tours?', 'These requests are considered case by case. The driver’s accommodation and meals are among the items set out in the quote.'],
+        ['How far ahead should we book a coach?', 'As early as possible — especially for Saturdays, May and June, which are busy with school and club trips, and the week of Dour Festival in July.'],
+      ],
+      related: ['groups', 'schools', 'hainaut'],
+    },
+
+    /* ------------------------------------------------------------ */
+    groups: {
+      slug: 'group-tours-coach-belgium',
+      nav: 'Group tours',
+      card: 'Tour groups, clubs and societies: a coach and driver for day trips across Belgium and northern France.',
+      service: 'Group tours and day trips by coach from Dour',
+      title: 'Group Day Trips by Coach from Dour – Belgium & Northern France',
+      desc: 'Coach and driver for group day trips from Dour, Belgium: tour groups, sports clubs, societies. Ideas for destinations in Hainaut, Belgium and northern France.',
+      eyebrow: 'Tour groups · clubs · societies',
+      h1: 'Group tours and day trips by coach',
+      lead: 'A tour group based near Mons for a few days, a sports club over for a tournament, a society on its annual outing: everyone travels together, and nobody has to drive on the right-hand side of the road.',
+      img: 'coach',
+      imgAlt: 'Touring coach at dusk',
+      sections: [
+        {
+          h2: 'Who books a coach with us?',
+          html: `<ul>
+<li><strong>Tour organisers and travel groups</strong> staying in the Mons area who need ground transport for excursions;</li>
+<li><strong>sports clubs</strong> travelling to matches, tournaments and training camps;</li>
+<li><strong>societies, associations and alumni groups</strong> on cultural visits or reunions;</li>
+<li><strong>groups of older travellers</strong>, for whom comfort and no changes matter most;</li>
+<li><strong>families and wedding parties</strong> bringing guests together — see also <a href="{{events}}">event transport</a>.</li>
+</ul>`,
+        },
+        {
+          h2: 'Day-trip ideas from Dour',
+          html: `<p>From the western end of Hainaut, a great deal is within reach in a day. A few examples:</p>
+<h3>In Hainaut</h3>
+<p>Pairi Daiza, the large zoological park at Brugelette; the Grand-Hornu and Bois-du-Luc mining sites, both UNESCO World Heritage; the historic centre of <a href="{{mons}}">Mons</a>; and PASS, the science park at Frameries.</p>
+<h3>Elsewhere in Belgium</h3>
+<p><a href="{{brussels}}">Brussels</a> and its museums, Bruges and Ghent, the Belgian coast, the Ardennes — and the First World War sites around Ypres (Ieper), where the Last Post is sounded at the Menin Gate every evening.</p>
+<h3>Northern France</h3>
+<p><a href="{{valenciennes}}">Valenciennes</a>, Lille and its Christmas market, the Vimy and Somme battlefields, or the Opal Coast for groups happy to start early.</p>
+<p>For the longest trips, factor in the driver’s hours, explained on the <a href="{{coach}}">coach hire with driver</a> page.</p>`,
+        },
+        {
+          h2: 'Making the day run smoothly',
+          html: `<ul>
+<li><strong>One pick-up point or several?</strong> A single meeting point keeps things simple. If your group is spread across several hotels, list them in your request.</li>
+<li><strong>A realistic timetable</strong> with time for boarding, breaks and a margin for the return.</li>
+<li><strong>Final numbers</strong> confirmed a few days before the trip.</li>
+<li><strong>A group leader</strong> reachable on the day, as the driver’s point of contact.</li>
+</ul>
+<p>Travelling with a school? <a href="{{schools}}">School trips by coach</a> covers the specific points.</p>`,
+        },
+      ],
+      faq: [
+        ['Can the coach collect from several hotels?', 'Yes. List the pick-up points and how many people are at each, and the route and departure time will be planned accordingly.'],
+        ['Does the driver wait while we visit?', 'Depending on the type of hire, the coach can stay with the group or return at an agreed time. Include the day’s programme in your request.'],
+        ['Are you partners of the parks and sites mentioned?', 'No — they are only examples. Entrance tickets and on-site bookings remain the organiser’s responsibility.'],
+      ],
+      related: ['coach', 'schools', 'airport'],
+    },
+
+    /* ------------------------------------------------------------ */
+    schools: {
+      slug: 'school-trips-coach-belgium',
+      nav: 'School trips',
+      card: 'Western Front visits, Brussels study trips and exchanges: local coach transport for school groups.',
+      service: 'School trip coach transport in Belgium',
+      title: 'School Trip Coach Hire in Belgium – Mons, Ypres, Brussels',
+      desc: 'Coach and driver for school groups in Belgium: First World War trips around Mons and Ypres, Brussels study visits, exchanges. Airport and Eurostar pick-ups.',
+      eyebrow: 'Schools · teachers · group leaders',
+      h1: 'School trips by coach in Belgium',
+      lead: 'Bringing pupils to Belgium by Eurostar or by air? You will still need a coach once you arrive. We provide local coach transport with a driver for school groups visiting Mons, the Western Front, Brussels and beyond.',
+      sections: [
+        {
+          h2: 'Mons and the First World War',
+          html: `<p>Mons holds a particular place in British history. On 23 August 1914 the British Expeditionary Force fought its first major battle of the war here, and on the morning of 11 November 1918, only hours before the Armistice, Canadian troops liberated the city.</p>
+<p>Just east of Mons, the <strong>St Symphorien Military Cemetery</strong> brings both chapters together: British and German soldiers lie side by side, including graves believed to be those of the first and last British soldiers killed in action. For history teachers it is a powerful starting point — and it is a short drive from Dour.</p>
+<p>From the area, the battlefields further afield are also within reach for a day: Ypres (Ieper) and the Menin Gate, or Vimy and the Somme in northern France, with the driving-hour rules factored in.</p>`,
+        },
+        {
+          h2: 'Other study visits',
+          html: `<ul>
+<li><strong>Industrial heritage</strong>: the Grand-Hornu and Bois-du-Luc, two of Wallonia’s four UNESCO-listed mining sites;</li>
+<li><strong>science</strong>: PASS at Frameries, a park devoted to science and technology;</li>
+<li><strong>politics and citizenship</strong>: <a href="{{brussels}}">Brussels</a> and the European institutions;</li>
+<li><strong>languages</strong>: a French-speaking region, ideal for immersion days and exchanges;</li>
+<li><strong>outdoors</strong>: the Hauts-Pays Natural Park, introduced in our <a href="{{guide}}">guide to Dour</a>.</li>
+</ul>`,
+        },
+        {
+          h2: 'Getting your group here',
+          html: `<p>Groups travelling from the UK by Eurostar usually arrive at <a href="{{stations}}">Brussels-Midi or Lille-Europe</a>; those flying tend to land at Brussels or Charleroi — see <a href="{{airport}}">airport transfers</a>. We can meet the group on arrival, run the excursions during the stay and take everyone back for departure.</p>
+<p>For the quote, please send:</p>
+<ul>
+<li>the number of pupils and staff;</li>
+<li>arrival and departure details (train or flight numbers and times);</li>
+<li>where you are staying;</li>
+<li>a draft itinerary for each day;</li>
+<li>any accessibility needs.</li>
+</ul>
+<p>Seat belts must be worn on board wherever they are fitted, so a reminder to pupils before departure is always worthwhile. The general rules of hire — options, pricing, driving hours — are on the <a href="{{coach}}">coach hire with driver</a> page.</p>`,
+        },
+      ],
+      faq: [
+        ['Can you meet our group from the Eurostar?', 'Yes. Send us the train number, arrival time and station, together with your accommodation address. The meeting point is confirmed with the quote.'],
+        ['Can the same coach and driver stay with us for the whole trip?', 'Multi-day programmes are considered case by case. Send the full itinerary so that driving hours, rest periods and the driver’s accommodation can be planned.'],
+        ['Can the quote be addressed to the school?', 'Yes. Include the school’s invoicing details and any reference numbers it requires in your request.'],
+      ],
+      related: ['coach', 'groups', 'mons'],
     },
 
     /* ------------------------------------------------------------ */
@@ -142,8 +313,8 @@ export default {
         },
         {
           h2: 'Pick-up anywhere in the municipality',
-          html: `<p>We collect from central Dour and from each of its villages: <strong>Élouges</strong>, near the festival grounds; <strong>Wihéries</strong>, towards Quiévrain and the border; and <strong>Blaugies</strong>, on the edge of the Hauts-Pays Natural Park. Requests from neighbouring towns are covered on the <a href="{{hainaut}}">private chauffeur in Hainaut</a> page.</p>
-<p>Booking for a company rather than for yourself? See <a href="{{business}}">corporate transport</a>.</p>`,
+          html: `<p>We collect from central Dour and from each of its villages: <strong>Élouges</strong>, near the festival grounds; <strong>Wihéries</strong>, towards Quiévrain and the border; and <strong>Blaugies</strong>, on the edge of the Hauts-Pays Natural Park. Neighbouring towns are listed on the <a href="{{hainaut}}">area served</a> page.</p>
+<p>Travelling as a larger party? <a href="{{coach}}">Coach hire with a driver</a> is usually the better fit. Booking for a company? See <a href="{{business}}">corporate transport</a>.</p>`,
         },
       ],
       faq: [
@@ -158,13 +329,13 @@ export default {
     airport: {
       slug: 'airport-transfer-dour',
       nav: 'Airport transfers',
-      card: 'Charleroi, Brussels Airport or Lille: a direct transfer between the terminal and your address in Dour.',
-      service: 'Airport transfer to and from Dour',
-      title: 'Airport Transfers to Dour – Charleroi, Brussels & Lille',
-      desc: 'Private airport transfers between Dour and Brussels South Charleroi, Brussels Airport (Zaventem) or Lille. Door-to-terminal, booked in advance, quoted by email.',
+      card: 'Charleroi, Brussels Airport or Lille: the whole group and its luggage, straight from the terminal.',
+      service: 'Group airport transfers by coach to and from Dour',
+      title: 'Group Airport Transfers by Coach – Charleroi, Brussels, Lille',
+      desc: 'Coach transfers for groups between Dour and Brussels South Charleroi, Brussels Airport (Zaventem) or Lille. Whole group and luggage together, quoted by email.',
       eyebrow: 'Charleroi · Brussels · Lille',
       h1: 'Airport transfers to and from Dour',
-      lead: 'No airport has a direct public transport link to Dour. A pre-booked transfer takes you straight from the arrivals hall to your door — or back again in time for your flight.',
+      lead: 'No airport has a direct public transport link to Dour. A pre-booked coach takes your whole group — tour party, team, wedding guests or school — from the arrivals hall to the door, or back in time for the flight.',
       img: 'airport',
       imgAlt: 'Airport departure hall',
       sections: [
@@ -191,8 +362,9 @@ export default {
 <p>Arriving by Eurostar or another high-speed train instead? See <a href="{{stations}}">train station transfers</a>.</p>`,
         },
         {
-          h2: 'Arriving for the festival or for work',
-          html: `<p>In July, many travellers fly in for the Dour Festival with tents and rucksacks; our <a href="{{festival}}">Dour Festival transport</a> page has specific advice for that week. Companies welcoming visitors from abroad will find the practical details under <a href="{{business}}">corporate transport</a>.</p>`,
+          h2: 'Groups, festival-goers and business visitors',
+          html: `<p>For a group, one coach avoids splitting people across several cars and coordinating separate arrivals: everyone meets at one point in the terminal and travels together. In July, many groups fly in for Dour Festival with tents and rucksacks — our <a href="{{festival}}">Dour Festival transport</a> page has advice for that week. Companies welcoming delegations will find the practical details under <a href="{{business}}">corporate transport</a>.</p>
+<p>Travelling alone or as a couple? A <a href="{{chauffeur}}">private chauffeur</a> is the better fit.</p>`,
         },
       ],
       faq: [
@@ -378,10 +550,10 @@ export default {
     events: {
       slug: 'event-transport-dour',
       nav: 'Event transport',
-      card: 'Weddings, family celebrations, concerts and nights out, with the journey home arranged in advance.',
-      service: 'Event transport in the Dour area',
-      title: 'Event Transport in Dour – Weddings, Parties & Concerts',
-      desc: 'Wedding, family celebration, concert or company evening near Dour? Arrange transport there and back for you and your guests. Individual quotes by email.',
+      card: 'Weddings, celebrations, concerts and nights out: your guests travel together by coach, there and back.',
+      service: 'Coach transport for events in the Dour area',
+      title: 'Wedding & Event Coach Hire in Dour – Guest Transport',
+      desc: 'Wedding, family celebration, concert or company evening near Dour? A coach with driver takes your guests there and back. Individual quotes by email.',
       eyebrow: 'Weddings · celebrations · concerts',
       h1: 'Event transport in Dour and the surrounding area',
       lead: 'Nobody should have to choose between enjoying the evening and driving home. Sort out the journeys beforehand and leave the car behind.',
@@ -391,7 +563,7 @@ export default {
         {
           h2: 'What kind of events?',
           html: `<h3>Weddings and family occasions</h3>
-<p>A Belgian wedding day typically moves between several places: the civil ceremony at the town hall, sometimes a religious ceremony, photographs, then the reception venue. Dedicated transport can be arranged for the couple, for older relatives, or for guests who have travelled from abroad and are staying locally. Christenings, communions and milestone birthdays raise the same questions on a smaller scale.</p>
+<p>A Belgian wedding day typically moves between several places: the civil ceremony at the town hall, sometimes a religious ceremony, photographs, then the reception venue. A coach keeps the guests together between venues — and, above all, gets everyone home at the end of the night with nobody behind the wheel. It can also shuttle guests from abroad between their hotels and the venue. Christenings, communions and milestone birthdays raise the same questions on a smaller scale.</p>
 <h3>Concerts, festivals and evenings out</h3>
 <p>A concert in Mons, a show in Brussels, a match in Valenciennes: getting there is rarely the problem — it is the late journey back. Booking both legs means not searching for a ride at midnight. For the big event in July, see <a href="{{festival}}">Dour Festival transport</a>.</p>
 <h3>Company events</h3>
@@ -425,7 +597,7 @@ export default {
     festival: {
       slug: 'dour-festival-transport',
       nav: 'Dour Festival transport',
-      card: 'Getting to the festival site from the airport, a station or your accommodation — and back again.',
+      card: 'Festival groups: getting to the site from the airport, a station or your accommodation — and back again.',
       service: 'Private transport for the Dour Festival',
       title: 'Dour Festival Transport 2027 – Airport & Station Transfers',
       desc: 'How to get to Dour Festival: private transfers from Charleroi, Brussels or Lille airports and nearby stations to the festival site. Independent service.',
@@ -447,7 +619,7 @@ export default {
 <li><strong>you are arriving by train</strong> at Brussels-Midi, Mons, Saint-Ghislain or Valenciennes — see <a href="{{stations}}">train station transfers</a>;</li>
 <li><strong>you are staying off site</strong>, in a hotel, B&amp;B or rented house in the area, and want daily runs without anyone having to drive;</li>
 <li><strong>you are leaving at an awkward hour</strong> — early on the last morning or in the middle of the night, when shared options are full or not running;</li>
-<li><strong>you are travelling as a small group</strong> and would rather share one direct ride.</li>
+<li><strong>you are travelling as a group</strong> — friends, a club, an organised trip — and would rather share one direct coach than queue for shuttles.</li>
 </ul>`,
         },
         {
@@ -480,13 +652,13 @@ export default {
     business: {
       slug: 'corporate-transport-dour',
       nav: 'Corporate transport',
-      card: 'Visitors, staff and seminars: business journeys arranged and confirmed in writing.',
-      service: 'Corporate transport in Dour',
-      title: 'Corporate Transport in Dour & the Borinage – Business Travel',
-      desc: 'Business transfers for companies in Dour and the Borinage: airport and station pick-ups for visitors, meetings in Brussels or Mons, seminars. Quote by email.',
-      eyebrow: 'Companies · consultants · institutions',
-      h1: 'Corporate transport in Dour',
-      lead: 'A client to meet at the airport, an auditor expected on site, a team heading to a trade fair: hand over the journey and concentrate on the meeting.',
+      card: 'Teams, seminars, trade fairs and delegations: your company’s group travel by coach.',
+      service: 'Corporate coach hire with driver in Dour',
+      title: 'Corporate Coach Hire in Dour & the Borinage – Group Travel',
+      desc: 'Coach hire with driver for companies in Dour and the Borinage: trade fairs, seminars, team days, staff shuttles and visiting delegations. Quotes by email.',
+      eyebrow: 'Companies · institutions · organisers',
+      h1: 'Corporate coach hire in Dour',
+      lead: 'A team heading to a trade fair, an off-site seminar, a delegation arriving at the airport: your people travel together, and you concentrate on the meeting.',
       img: 'interior',
       imgAlt: 'Well-kept car interior',
       sections: [
@@ -495,9 +667,10 @@ export default {
           html: `<p>Businesses in Dour, Élouges and the industrial estates of the Borinage regularly host people who do not know the region and have no vehicle here. If that is you, the practical picture is simple: the nearest airports are Charleroi, Brussels and Lille; the nearest mainline stations are Mons and Saint-Ghislain; and from any of them, the last leg to the site is by road.</p>
 <p>The requests we see most often are:</p>
 <ul>
-<li><strong>meeting visitors</strong> — clients, suppliers, auditors, engineers — at the <a href="{{airport}}">airport</a> or <a href="{{stations}}">station</a> and driving them to site;</li>
-<li><strong>staff travel</strong> to meetings in <a href="{{brussels}}">Brussels</a>, <a href="{{mons}}">Mons</a> or <a href="{{valenciennes}}">Valenciennes</a>;</li>
-<li><strong>trade fairs and seminars</strong>, with a shared outward and return journey for the team;</li>
+<li><strong>trade fairs and seminars</strong>, with a shared outward and return journey for the whole team — to <a href="{{brussels}}">Brussels</a>, Lille or <a href="{{valenciennes}}">Valenciennes</a>, for instance;</li>
+<li><strong>team days and company outings</strong>, with the coach on hand all day;</li>
+<li><strong>staff shuttles</strong> during a site move, a construction project or a parking shortage;</li>
+<li><strong>visiting delegations</strong> — clients, suppliers, auditors — met at the <a href="{{airport}}">airport</a> or <a href="{{stations}}">station</a> and driven to site;</li>
 <li><strong>internal events</strong> such as staff dinners and openings — see also <a href="{{events}}">event transport</a>.</li>
 </ul>`,
         },
@@ -514,7 +687,7 @@ export default {
         {
           h2: 'One-off or recurring',
           html: `<p>Some companies write to us once a year; others have visitors every month. Either way, each journey is requested and confirmed in writing. If your needs are recurring, describe them in your first email and we will look at how best to handle them.</p>
-<p>Self-employed professionals can of course use the service in the same way — see <a href="{{chauffeur}}">private chauffeur in Dour</a>.</p>`,
+<p>For a single visitor or a two-person meeting, a <a href="{{chauffeur}}">private chauffeur</a> is often enough. The hire options and what goes into a coach price are explained under <a href="{{coach}}">coach hire with driver</a>.</p>`,
         },
       ],
       faq: [
@@ -527,14 +700,14 @@ export default {
 
     /* ------------------------------------------------------------ */
     hainaut: {
-      slug: 'private-chauffeur-hainaut',
+      slug: 'coach-hire-hainaut',
       nav: 'Area served',
       card: 'Dour and its villages, the Borinage and the Hauts-Pays: where we pick up.',
-      service: 'Private chauffeur in Hainaut',
-      title: 'Private Chauffeur in Hainaut – Dour, Borinage & Hauts-Pays',
-      desc: 'Private chauffeur service in western Hainaut, Belgium: Dour, Élouges, Wihéries, Blaugies and neighbouring towns in the Borinage and Hauts-Pays.',
+      service: 'Coach hire with driver in Hainaut',
+      title: 'Coach Hire in Hainaut, Belgium – Dour, Borinage & Hauts-Pays',
+      desc: 'Coach hire with driver in western Hainaut, Belgium: Dour, Élouges, Wihéries, Blaugies and neighbouring towns in the Borinage and the Hauts-Pays.',
       eyebrow: 'Hainaut · Wallonia · Belgium',
-      h1: 'Private chauffeur in Hainaut: the area around Dour',
+      h1: 'Coach hire in Hainaut: the area around Dour',
       lead: 'AutoCar Dour is rooted in Dour, at the western end of Hainaut province, between the Borinage, the Hauts-Pays and the French border.',
       sections: [
         {
@@ -561,7 +734,7 @@ export default {
         {
           h2: 'Where can you go?',
           lead: 'Pick-ups are local; destinations reach well beyond Hainaut.',
-          cards: ['mons', 'brussels', 'valenciennes', 'airport', 'stations'],
+          cards: ['groups', 'schools', 'airport', 'mons', 'brussels', 'valenciennes'],
         },
         {
           h2: 'A local service, on request',
@@ -573,7 +746,7 @@ export default {
         ['Do you pick up in Mons itself?', 'Mons is first and foremost a frequent destination from Dour. For a journey starting in Mons, send your request and it will be considered subject to availability.'],
         ['Do you travel into France?', 'Yes, particularly to Valenciennes and the Nord department. See the Dour – Valenciennes page.'],
       ],
-      related: ['chauffeur', 'guide', 'mons'],
+      related: ['coach', 'groups', 'guide'],
     },
 
     /* ------------------------------------------------------------ */
@@ -614,7 +787,7 @@ export default {
         {
           h2: 'Getting to Dour and getting around',
           html: `<p>Dour is close to the motorway linking Mons with Valenciennes, which puts Mons, Brussels and northern France within easy driving distance. There is, however, no passenger railway station: trains stop at Saint-Ghislain or Mons, and the rest of the journey is by bus or car.</p>
-<p>To reach Dour from a <a href="{{stations}}">station</a> or an <a href="{{airport}}">airport</a>, or to move between the villages and sights without a vehicle, you can book a <a href="{{chauffeur}}">private chauffeur</a>. The <a href="{{hainaut}}">area served</a> page shows which places are covered.</p>`,
+<p>To reach Dour from a <a href="{{stations}}">station</a> or an <a href="{{airport}}">airport</a>, or to move between the villages and sights without a vehicle, you can book a <a href="{{chauffeur}}">private chauffeur</a> or, for a group, <a href="{{coach}}">a coach with driver</a>. The <a href="{{hainaut}}">area served</a> page shows which places are covered.</p>`,
         },
       ],
       related: ['festival', 'hainaut', 'airport'],
