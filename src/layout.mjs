@@ -28,6 +28,7 @@ function head(L, key, v) {
     name: SITE.name,
     url: `${L.domain}/`,
     email: L.email,
+    telephone: SITE.tel,
     areaServed: [
       { '@type': 'City', name: 'Dour' },
       { '@type': 'AdministrativeArea', name: 'Hainaut' },
@@ -81,10 +82,17 @@ ${ld({ '@context': 'https://schema.org', '@graph': graph })}`;
 }
 
 /* ---------- Header / footer ---------- */
+const PHONE_ICON = '<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>';
+const tel = (cls = '') => `<a${cls ? ` class="${cls}"` : ''} href="tel:${SITE.tel}">${PHONE_ICON} ${SITE.phone}</a>`;
+
 function header(L, key) {
   const O = other(L);
   return `<a class="skip" href="#main">${L.ui.skip}</a>
 <header class="hdr">
+  <div class="topbar"><div class="wrap topbar-in">
+    <span class="topbar-txt">${L.ui.callUs}</span>
+    ${tel('topbar-tel')}
+  </div></div>
   <div class="wrap hdr-in">
     <a class="brand" href="/" aria-label="${SITE.name} — ${L.ui.home}">AutoCar <span>Dour</span></a>
     <button class="nav-btn" type="button" aria-expanded="false" aria-controls="nav">${L.ui.menu}</button>
@@ -110,7 +118,7 @@ function footer(L, key) {
     <div>
       <p class="brand">AutoCar <span>Dour</span></p>
       <p>${L.ui.footerAbout}</p>
-      <p><a href="mailto:${L.email}">${L.email}</a></p>
+      <p>${tel()}<br><a href="mailto:${L.email}">${L.email}</a></p>
     </div>
     ${L.footer.map(col).join('\n    ')}
   </div>
@@ -134,6 +142,7 @@ function hero(L, key) {
     <p class="hero-lead">${links(L, p.lead)}</p>
     ${p.plain ? '' : `<div class="btn-row">
       <a class="btn btn-accent btn-lg" href="${key === 'contact' ? '#quote' : url(L, 'contact')}">${L.ui.quote}</a>
+      ${tel('btn btn-ghost btn-lg btn-tel')}
       <a class="btn btn-ghost btn-lg" href="mailto:${L.email}">${L.email}</a>
     </div>`}
   </div>
@@ -199,7 +208,7 @@ function quote(L, key) {
     <div>
       <h2>${f.title}</h2>
       <p class="lead">${f.intro}</p>
-      <p class="quote-mail">${f.mailLabel}<br><a href="mailto:${L.email}">${L.email}</a></p>
+      <p class="quote-mail">${f.mailLabel}<br>${tel()}<br><a href="mailto:${L.email}">${L.email}</a></p>
     </div>
     <form class="form" name="${f.name}" method="POST" action="${url(L, 'thanks')}" data-netlify="true" netlify-honeypot="bot-field">
       <input type="hidden" name="form-name" value="${f.name}">

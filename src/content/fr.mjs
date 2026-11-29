@@ -1,7 +1,7 @@
 /**
  * Contenu français (fr-BE) — autocardour.be
  * Dans les textes, {{cle}} est remplacé par l'URL de la page correspondante.
- * Ne rien affirmer ici sur l'entreprise qui n'ait été confirmé (téléphone, adresse,
+ * Ne rien affirmer ici sur l'entreprise qui n'ait été confirmé (adresse,
  * tarifs, flotte, agréments, horaires, avis clients).
  */
 export default {
@@ -22,6 +22,7 @@ export default {
     more: 'En savoir plus',
     faq: 'Questions fréquentes',
     related: 'À lire aussi',
+    callUs: 'Réservations et devis par téléphone',
     footerAbout: 'Location d’autocar avec chauffeur et transport de groupes au départ de Dour, Blaugies, Wihéries et Élouges, dans le Hainaut.',
   },
 
@@ -37,7 +38,7 @@ export default {
     name: 'devis',
     title: 'Demandez votre devis',
     intro: 'Décrivez votre trajet : date, lieu de prise en charge, destination et nombre de passagers. Nous revenons vers vous par e-mail avec une proposition adaptée.',
-    mailLabel: 'Vous préférez écrire directement ?',
+    mailLabel: 'Vous préférez nous appeler ou nous écrire ?',
     hp: 'Ne pas remplir ce champ',
     submit: 'Envoyer ma demande',
     note: 'Les informations envoyées servent uniquement à répondre à votre demande. Voir notre <a href="{{privacy}}">politique de confidentialité</a>.',
@@ -796,16 +797,16 @@ export default {
     contact: {
       slug: 'contact',
       nav: 'Contact',
-      card: 'Envoyez votre demande de devis par formulaire ou par e-mail.',
+      card: 'Appelez-nous ou envoyez votre demande de devis par formulaire ou par e-mail.',
       title: 'Contact et devis – AutoCar Dour, 7370 Dour',
-      desc: 'Contactez AutoCar Dour pour un devis de transport privé au départ de Dour : formulaire en ligne ou e-mail à info@autocardour.be.',
-      eyebrow: 'Devis par e-mail',
+      desc: 'Contactez AutoCar Dour pour un devis de location d’autocar au départ de Dour : téléphone +32 65 111 077, formulaire en ligne ou e-mail à info@autocardour.be.',
+      eyebrow: 'Téléphone, formulaire ou e-mail',
       h1: 'Contact et demande de devis',
-      lead: 'Toutes les demandes sont traitées par écrit. Utilisez le formulaire ci-dessous ou écrivez-nous directement.',
+      lead: 'Appelez-nous au <a href="tel:+3265111077">+32 65 111 077</a>, utilisez le formulaire ci-dessous ou écrivez-nous directement.',
       sections: [
         {
           h2: 'Comment nous joindre',
-          html: `<p>Pour le moment, AutoCar Dour répond aux demandes <strong>par e-mail uniquement</strong> : <a href="mailto:info@autocardour.be">info@autocardour.be</a>. Le formulaire de cette page envoie votre demande à la même adresse.</p>
+          html: `<p>Par téléphone : <a href="tel:+3265111077"><strong>+32 65 111 077</strong></a>. Par e-mail : <a href="mailto:info@autocardour.be">info@autocardour.be</a>. Le formulaire de cette page envoie votre demande à la même adresse e-mail, et le devis vous est confirmé par écrit.</p>
 <p>Pour recevoir une réponse utile dès le premier échange, donnez-nous la date, l’heure, les adresses de départ et d’arrivée, et le nombre de passagers. Pour un <a href="{{airport}}">transfert aéroport</a>, ajoutez le numéro de vol.</p>
 <p>English speakers can reach us through our English website, <a href="https://autocardour.com/contact/" hreflang="en" lang="en">autocardour.com</a>.</p>`,
         },

@@ -2,7 +2,7 @@
  * English content (en) — autocardour.com
  * In body text, {{key}} is replaced with the URL of the matching page.
  * Do not state anything here about the company that has not been confirmed
- * (phone, address, prices, fleet, licences, opening hours, customer reviews).
+ * (address, prices, fleet, licences, opening hours, customer reviews).
  */
 export default {
   code: 'en',
@@ -22,6 +22,7 @@ export default {
     more: 'Learn more',
     faq: 'Frequently asked questions',
     related: 'Related pages',
+    callUs: 'Bookings and quotes by phone',
     footerAbout: 'Coach hire with driver and group transport from Dour, Blaugies, Wihéries and Élouges in Hainaut, Belgium.',
   },
 
@@ -37,7 +38,7 @@ export default {
     name: 'quote',
     title: 'Request your quote',
     intro: 'Tell us about your journey: date, pick-up point, destination and number of passengers. We will reply by email with a proposal that fits.',
-    mailLabel: 'Prefer to write to us directly?',
+    mailLabel: 'Prefer to call or write to us?',
     hp: 'Leave this field empty',
     submit: 'Send my request',
     note: 'The details you send are used only to answer your request. See our <a href="{{privacy}}">privacy policy</a>.',
@@ -797,16 +798,16 @@ export default {
     contact: {
       slug: 'contact',
       nav: 'Contact',
-      card: 'Send your quote request by form or by email.',
+      card: 'Call us, or send your quote request by form or by email.',
       title: 'Contact & Quotes – AutoCar Dour, Belgium',
-      desc: 'Contact AutoCar Dour for a private transport quote to or from Dour, Belgium: online form or email info@autocardour.com.',
-      eyebrow: 'Quotes by email',
+      desc: 'Contact AutoCar Dour for a coach hire quote to or from Dour, Belgium: phone +32 65 111 077, online form or email info@autocardour.com.',
+      eyebrow: 'Phone, form or email',
       h1: 'Contact us and request a quote',
-      lead: 'All requests are handled in writing. Use the form below or email us directly.',
+      lead: 'Call us on <a href="tel:+3265111077">+32 65 111 077</a>, use the form below or email us directly.',
       sections: [
         {
           h2: 'How to reach us',
-          html: `<p>For the time being, AutoCar Dour answers requests <strong>by email only</strong>: <a href="mailto:info@autocardour.com">info@autocardour.com</a>. The form on this page sends your request to the same address.</p>
+          html: `<p>By phone: <a href="tel:+3265111077"><strong>+32 65 111 077</strong></a> (within Belgium: 065 111 077). By email: <a href="mailto:info@autocardour.com">info@autocardour.com</a>. The form on this page sends your request to the same email address, and your quote is always confirmed in writing.</p>
 <p>To get a useful answer first time, give us the date, the time, the pick-up and drop-off addresses and the number of passengers. For an <a href="{{airport}}">airport transfer</a>, add your flight number.</p>
 <p>Vous préférez le français ? Rendez-vous sur <a href="https://autocardour.be/contact/" hreflang="fr-BE" lang="fr">autocardour.be</a>.</p>`,
         },

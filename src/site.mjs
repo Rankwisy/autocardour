@@ -2,7 +2,7 @@
 import fr from './content/fr.mjs';
 import en from './content/en.mjs';
 
-export const SITE = { name: 'AutoCar Dour' };
+export const SITE = { name: 'AutoCar Dour', phone: '+32 65 111 077', tel: '+3265111077' };
 
 /* Temporary photography: Unsplash stock, or AI-generated images on Cloudinary
    ({ cld: public path, tx: transformation applied before resizing }). Replace with real photos when available. */
