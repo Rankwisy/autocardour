@@ -2,14 +2,16 @@
 import fr from './content/fr.mjs';
 import en from './content/en.mjs';
 
-export const SITE = { name: 'AutoCar Dour', phone: '+32 65 111 077', tel: '+3265111077' };
+export const SITE = { name: 'AutoCar Dour', phone: '+32 480 217 008', tel: '+32480217008' };
 
 /* Temporary photography: Unsplash stock, or AI-generated images on Cloudinary
    ({ cld: public path, tx: transformation applied before resizing }). Replace with real photos when available. */
 export const PHOTOS = {
   // AI-generated (Cloudinary): coach in the Hainaut countryside; crop removes a generated signature at the bottom.
   coach: { cld: 'autocardour/autocar-campagne-hainaut.jpg', tx: 'c_crop,h_0.9,g_north/' },
-  coachSide: 'photo-1557223562-6c77ef16210f',
+  // Supplied by the client: modern Volvo coach in Brussels (coach hire page hero).
+  // textRight: the coach is on the left of this photo, so the hero text goes on the right.
+  volvo: { cld: 'autocardour/location-autocar-volvo-avec-chauffeur-bruxelles', textRight: true },
   hero: 'photo-1610099610040-ab19f3a5ec35',
   chauffeur: 'photo-1558222209-134191edfe0d',
   interior: 'photo-1652860316277-370ca5b1b1df',

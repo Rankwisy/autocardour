@@ -117,8 +117,8 @@ export default {
       eyebrow: 'Autocar + chauffeur',
       h1: 'Location d’autocar avec chauffeur : comment ça se passe',
       lead: 'Vous réservez le véhicule et son chauffeur professionnel pour votre groupe. Voici ce que comprend la location, ce qui en détermine le prix et comment préparer une demande de devis efficace.',
-      img: 'coachSide',
-      imgAlt: 'Autocar stationné le long d’un trottoir',
+      img: 'volvo',
+      imgAlt: 'Autocar Volvo moderne avec chauffeur sur une avenue de Bruxelles, avec la Grand-Place et l’Atomium en arrière-plan',
       sections: [
         {
           h2: 'Ce que comprend la location',
@@ -799,14 +799,14 @@ export default {
       nav: 'Contact',
       card: 'Appelez-nous ou envoyez votre demande de devis par formulaire ou par e-mail.',
       title: 'Contact et devis – AutoCar Dour, 7370 Dour',
-      desc: 'Contactez AutoCar Dour pour un devis de location d’autocar au départ de Dour : téléphone +32 65 111 077, formulaire en ligne ou e-mail à info@autocardour.be.',
+      desc: 'Contactez AutoCar Dour pour un devis de location d’autocar au départ de Dour : téléphone +32 480 217 008, formulaire en ligne ou e-mail à info@autocardour.be.',
       eyebrow: 'Téléphone, formulaire ou e-mail',
       h1: 'Contact et demande de devis',
-      lead: 'Appelez-nous au <a href="tel:+3265111077">+32 65 111 077</a>, utilisez le formulaire ci-dessous ou écrivez-nous directement.',
+      lead: 'Appelez-nous au <a href="tel:+32480217008">+32 480 217 008</a>, utilisez le formulaire ci-dessous ou écrivez-nous directement.',
       sections: [
         {
           h2: 'Comment nous joindre',
-          html: `<p>Par téléphone : <a href="tel:+3265111077"><strong>+32 65 111 077</strong></a>. Par e-mail : <a href="mailto:info@autocardour.be">info@autocardour.be</a>. Le formulaire de cette page envoie votre demande à la même adresse e-mail, et le devis vous est confirmé par écrit.</p>
+          html: `<p>Par téléphone : <a href="tel:+32480217008"><strong>+32 480 217 008</strong></a>. Par e-mail : <a href="mailto:info@autocardour.be">info@autocardour.be</a>. Le formulaire de cette page envoie votre demande à la même adresse e-mail, et le devis vous est confirmé par écrit.</p>
 <p>Pour recevoir une réponse utile dès le premier échange, donnez-nous la date, l’heure, les adresses de départ et d’arrivée, et le nombre de passagers. Pour un <a href="{{airport}}">transfert aéroport</a>, ajoutez le numéro de vol.</p>
 <p>English speakers can reach us through our English website, <a href="https://autocardour.com/contact/" hreflang="en" lang="en">autocardour.com</a>.</p>`,
         },

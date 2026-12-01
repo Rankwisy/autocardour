@@ -117,8 +117,8 @@ export default {
       eyebrow: 'Coach + professional driver',
       h1: 'Coach hire with driver: how it works',
       lead: 'You book the vehicle and its professional driver for your group. Here is what the hire includes, what determines the price and how to put together a quote request that gets a precise answer first time.',
-      img: 'coachSide',
-      imgAlt: 'Coach parked at the kerb',
+      img: 'volvo',
+      imgAlt: 'Modern Volvo coach with driver on a Brussels avenue, with the Grand-Place and the Atomium in the background',
       sections: [
         {
           h2: 'What the hire includes',
@@ -800,14 +800,14 @@ export default {
       nav: 'Contact',
       card: 'Call us, or send your quote request by form or by email.',
       title: 'Contact & Quotes – AutoCar Dour, Belgium',
-      desc: 'Contact AutoCar Dour for a coach hire quote to or from Dour, Belgium: phone +32 65 111 077, online form or email info@autocardour.com.',
+      desc: 'Contact AutoCar Dour for a coach hire quote to or from Dour, Belgium: phone +32 480 217 008, online form or email info@autocardour.com.',
       eyebrow: 'Phone, form or email',
       h1: 'Contact us and request a quote',
-      lead: 'Call us on <a href="tel:+3265111077">+32 65 111 077</a>, use the form below or email us directly.',
+      lead: 'Call us on <a href="tel:+32480217008">+32 480 217 008</a>, use the form below or email us directly.',
       sections: [
         {
           h2: 'How to reach us',
-          html: `<p>By phone: <a href="tel:+3265111077"><strong>+32 65 111 077</strong></a> (within Belgium: 065 111 077). By email: <a href="mailto:info@autocardour.com">info@autocardour.com</a>. The form on this page sends your request to the same email address, and your quote is always confirmed in writing.</p>
+          html: `<p>By phone: <a href="tel:+32480217008"><strong>+32 480 217 008</strong></a> (within Belgium: 0480 217 008). By email: <a href="mailto:info@autocardour.com">info@autocardour.com</a>. The form on this page sends your request to the same email address, and your quote is always confirmed in writing.</p>
 <p>To get a useful answer first time, give us the date, the time, the pick-up and drop-off addresses and the number of passengers. For an <a href="{{airport}}">airport transfer</a>, add your flight number.</p>
 <p>Vous préférez le français ? Rendez-vous sur <a href="https://autocardour.be/contact/" hreflang="fr-BE" lang="fr">autocardour.be</a>.</p>`,
         },

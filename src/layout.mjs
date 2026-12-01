@@ -133,7 +133,7 @@ function footer(L, key) {
 function hero(L, key) {
   const p = L.pages[key];
   const crumbs = key === 'home' ? '' : `<nav class="crumbs" aria-label="${L.ui.breadcrumb}"><a href="/">${L.ui.home}</a> <span aria-hidden="true">/</span> <span aria-current="page">${p.nav}</span></nav>`;
-  return `<section class="hero${key === 'home' ? ' hero-home' : ''}">
+  return `<section class="hero${key === 'home' ? ' hero-home' : ''}${PHOTOS[p.img]?.textRight ? ' hero-right' : ''}">
   ${p.img ? `<div class="hero-media">${photo(p.img, p.imgAlt, { w: 1600, eager: true })}</div>` : ''}
   <div class="wrap hero-in">
     ${crumbs}
